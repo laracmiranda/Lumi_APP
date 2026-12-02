@@ -1,8 +1,8 @@
 // Preenche versão, tamanho, link direto e SHA-256 com a última Release do GitHub (o próprio GitHub calcula o SHA-256).
 // Se a consulta falhar, a página continua com o link para a página de versões e sem os detalhes.
 ;(function () {
-  var API = 'https://api.github.com/repos/laracmiranda/lumi-app/releases/latest'
-  var RELEASES = 'https://github.com/laracmiranda/lumi-app/releases/download/'
+  var API = 'https://api.github.com/repos/laracmiranda/Lumi_APP/releases/latest'
+  var RELEASES = 'https://github.com/laracmiranda/Lumi_APP/releases/download/'
   var TAG = /^v\d{1,4}\.\d{1,4}\.\d{1,4}$/
   var FILE = /^Lumi-Setup-\d{1,4}\.\d{1,4}\.\d{1,4}\.exe$/
   var SHA = /^sha256:([0-9a-f]{64})$/

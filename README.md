@@ -14,7 +14,7 @@ Aplicativo desktop para Windows que organiza a preparação para concursos públ
 flashcards com repetição espaçada, cronograma com revisões, diário de estudos, dashboard e a **LumIA**, uma mentora de
 estudos que funciona até sem chave de IA. Tudo fica no seu computador, funciona offline e não pede cadastro.
 
-🌟 Conheça e baixe: [Lumi](https://laracmiranda.github.io/lumi-app/) </br>
+🌟 Conheça e baixe: [Lumi](https://laracmiranda.github.io/Lumi_APP/) </br>
 📄 Entenda o projeto: [DDR — Documento de Definição de Requisitos](./DDR.md)
 
 ---
@@ -145,7 +145,7 @@ Todo o desenvolvimento seguiu o [DDR](./DDR.md), etapa por etapa.
 
 ## 📦 Instalação
 
-1. Baixe o `Lumi-Setup-x.y.z.exe` na [página de versões](https://github.com/laracmiranda/lumi-app/releases/latest)
+1. Baixe o `Lumi-Setup-x.y.z.exe` na [página de versões](https://github.com/laracmiranda/Lumi_APP/releases/latest)
 2. Confira o arquivo no PowerShell e compare com o SHA-256 mostrado ao lado do arquivo na página da versão
 
 ```powershell
